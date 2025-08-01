@@ -25,17 +25,17 @@ const Testimonial = () => {
             <div className='max-w-[1320px] mx-auto'>
                 <Swiper navigation={true} modules={[Navigation]} className="mySwiper">
        {
-        review.map(review=> <SwiperSlide key={review._id}>
+        review.map(review=> <SwiperSlide key={review?._id}>
 <div>
     <div className='flex items-center justify-center mt-4 md:mt-8'>
          <Rating
       style={{ maxWidth: 180 }}
-      value={review.rating}
+      value={review?.rating}
       
     />
     </div>
-    <p className='p-4 text-center'>{review.details}</p>
-    <h1 className='text-[#BB8506] font-semibold text-2xl text-center mb-2 '>{review.name}</h1>
+    <p className='p-4 text-center'>{review?.details}</p>
+    <h1 className='text-[#BB8506] font-semibold text-2xl text-center mb-2 '>{review?.name}</h1>
 </div>
         </SwiperSlide>)
        }

@@ -13,7 +13,7 @@ const MenuCategory = ({item,img,title}) => {
        
        <div className='grid md:mt-8 mt-3 p-4 lg:p-0 md:grid-cols-2 gap-4 md:gap-8 grid-cols-1 max-w-[1320px] mx-auto'>
         {
-            item.map(item=><MenuItem key={item._id} item={item}></MenuItem>)
+            item.map(item=><MenuItem key={item?._id} item={item}></MenuItem>)
         }
        </div>
  <div className=' mb-4 md:mt-5 p-2 max-w-[1320px] mx-auto'>

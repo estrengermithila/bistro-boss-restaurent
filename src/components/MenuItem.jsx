@@ -1,7 +1,7 @@
 import React from 'react';
 
 const MenuItem = ({item}) => {
-    const {image,name,recipe,category,price} = item
+    const {image,name,recipe,price} = item
     return (
         <div className='mb-2'>
            <div className='flex gap-3 flex-row justify-center items-center'>
